@@ -1,12 +1,713 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carolina Apolinário · Marketing & CRM</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-        <h1>Carolina Apolinario</h1>
-        <h2>Here's all my work!</h2>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+    <a href="#top" class="nav-logo">portfolio</a>
+    <div class="nav-right">
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#work" data-i18n="nav.work">work</a></li>
+            <li><a href="#creative" data-i18n="nav.creative">creative</a></li>
+            <li><a href="#shots" data-i18n="nav.shots">off the clock</a></li>
+            <li><a href="#contact" data-i18n="nav.contact">contact</a></li>
+        </ul>
+        <div class="lang-switch" id="lang-switch">
+            <button type="button" data-lang="pt">PT</button><span class="sep">·</span><button type="button" data-lang="en">EN</button><span class="sep">·</span><button type="button" data-lang="fr">FR</button>
+        </div>
+        <button class="nav-toggle" id="nav-toggle" aria-label="menu">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+    <h1 class="hero-name fu">
+        Carolina
+        <span class="l2">Apolinário.</span>
+    </h1>
+    <div class="hero-foot fu">
+        <div class="hero-where" data-i18n="hero.where">
+            <span>CRM Specialist<br>Copywriter<br>Content Strategist</span>
+            <span style="color: var(--sub); letter-spacing: .08em;">Paris, France</span>
+        </div>
+        <p class="hero-desc" data-i18n="hero.desc">
+            Six years of CRM, copy and international content strategy.
+        </p>
+        <div class="hero-nav-ctas">
+            <a href="#work" class="text-link" data-i18n="cta.work">work ↓</a>
+            <a href="#contact" class="text-link" data-i18n="cta.contact">contact ↓</a>
+        </div>
+    </div>
+</header>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+    <p class="sec-label" data-i18n="sec.about">About</p>
+    <div class="about-grid">
+        <div class="about-sidebar fu">
+            <p class="about-role" data-i18n="about.role">Marketing Specialist<br>&amp; Copywriter</p>
+            <p class="about-meta" data-i18n="about.meta">
+                Based in Paris, FR<br>
+                From Rio de Janeiro, BR<br>
+                <br>
+                Master CMW<br>
+                Université Gustave Eiffel<br>
+                2024–2026<br>
+                <br>
+                6+ years experience
+            </p>
+        </div>
+        <div class="about-text fu">
+            <p data-i18n="about.p1">I started in digital marketing at one of Brazil's largest e-commerce platforms and learned fast that every word has a cost and every click tells a story.</p>
+            <p data-i18n="about.p2">Since then: global CRM at <strong>Deezer</strong>, growth and localisation at <strong>Selina</strong>, and always writing: campaigns, copy, content, in three languages.</p>
+            <p data-i18n="about.p3">I think in cross-cultural. I like work that is precise and feels human at the same time.</p>
+            <div class="skills fu">
+                <span>CRM</span>
+                <span>Copywriting</span>
+                <span>Transcreation</span>
+                <span>SEO</span>
+                <span>Lifecycle Marketing</span>
+                <span>Content Strategy</span>
+                <span>Paid Media</span>
+                <span>Braze</span>
+                <span>Google Analytics</span>
+                <span>DaVinci Resolve</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- WORK -->
+<section class="section" id="work" style="padding-bottom:3rem;">
+    <p class="sec-label" data-i18n="sec.work">Work</p>
+
+    <!-- DEEZER -->
+    <div class="work-item">
+        <div class="work-head fu">
+            <span class="work-n">01</span>
+            <h2 class="work-co">Deezer</h2>
+            <div class="work-period" data-i18n="work.deezer.period">
+                CRM Specialist<br>
+                Sep 2024 – Sep 2025<br>
+                Paris
+            </div>
+        </div>
+        <div class="work-body work-body--media" style="align-items:flex-start;">
+            <div class="fu">
+                <p class="work-role" data-i18n="work.deezer.role">CRM · Lifecycle · Localisation</p>
+                <p class="work-desc" data-i18n="work.deezer.desc">Coordinated global CRM campaigns across EMEA and LATAM, from email and push segmentation to A/B testing across millions of subscribers. Supervised campaign copy across the brand's key languages.</p>
+                <div class="work-tags">
+                    <span>Braze</span>
+                    <span>A/B Testing</span>
+                    <span>Segmentation</span>
+                    <span>Lifecycle</span>
+                    <span>Localisation</span>
+                    <span>PT / EN / FR copy</span>
+                </div>
+                <div style="margin-top:2.5rem;">
+                    <div class="stat">
+                        <div class="stat-n">EMEA + LATAM</div>
+                        <div class="stat-l" data-i18n="work.deezer.stat1l">global campaign coverage</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-n">EN · PT · FR</div>
+                        <div class="stat-l" data-i18n="work.deezer.stat2l">copy ideation & supervision</div>
+                    </div>
+                </div>
+            </div>
+            <div class="work-media-col fu">
+                <div class="work-browser">
+                    <div class="work-browser-bar">
+                        <div class="work-browser-dot"></div>
+                        <div class="work-browser-dot"></div>
+                        <div class="work-browser-dot"></div>
+                    </div>
+                    <button class="video-embed" type="button"
+                        data-src="https://drive.google.com/file/d/1ebhsAhLod9tEhM6xN1qPb18Wm8yFFUSI/preview"
+                        aria-label="Play Deezer CRM video">
+                        <img src="img/deezer-cover.jpg" alt="Deezer CRM video">
+                    </button>
+                </div>
+                <p class="media-caption" data-i18n="media.caption">Example of LATAM communication featuring guest artist Capital Inicial to celebrate Rock Day.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- SELINA -->
+    <div class="work-item">
+        <div class="work-head fu">
+            <span class="work-n">02</span>
+            <h2 class="work-co">Selina</h2>
+            <div class="work-period" data-i18n="work.selina.period">
+                Growth Marketing & Localisation<br>
+                Mar 2022 – Aug 2024<br>
+                Remote
+            </div>
+        </div>
+        <div class="work-body work-body--media" style="align-items:flex-start;">
+            <div class="fu">
+                <p class="work-role" data-i18n="work.selina.role">Copywriting · Transcreation · CRM</p>
+                <p class="work-desc" data-i18n="work.selina.desc">Copywriter and translator for a global hospitality brand with properties in 25+ countries. Wrote and transcreated CRM, PPC and newsletter content end to end, adapting voice, tone and cultural nuance from English to Portuguese across global markets.</p>
+                <div class="work-tags">
+                    <span>CRM</span>
+                    <span>PPC</span>
+                    <span>Transcreation</span>
+                    <span>Growth</span>
+                    <span>Localisation</span>
+                </div>
+                <div class="work-stats-grid">
+                    <div class="stat">
+                        <div class="stat-n">+60.2%</div>
+                        <div class="stat-l" data-i18n="work.selina.stat1l">email open rate lift on localised campaigns</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-n">+17%</div>
+                        <div class="stat-l" data-i18n="work.selina.stat2l">CTR uplift through data personalisation and A/B testing</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-n">0.46%</div>
+                        <div class="stat-l" data-i18n="work.selina.stat3l">unsubscribe rate kept low through targeted, localised communication</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-n">100%</div>
+                        <div class="stat-l" data-i18n="work.selina.stat4l">of the brand's Portuguese content owned, written and transcreated</div>
+                    </div>
+                </div>
+            </div>
+            <div class="work-media-col fu">
+                <div class="slides-container">
+                    <iframe src="https://docs.google.com/presentation/d/1WEdWkGNhjE7pRLf-217r5nV0XeamP1EXzUfkehZhn3M/embed?start=false&loop=false&delayms=5000"
+                        allowfullscreen title="Selina Portfolio"></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- AMERICANAS -->
+    <div class="work-item">
+        <div class="work-head fu">
+            <span class="work-n">03</span>
+            <h2 class="work-co">Americanas S.A.</h2>
+            <div class="work-period" data-i18n="work.amer.period">
+                Marketing Specialist<br>
+                Sep 2019 – Jun 2022<br>
+                Rio de Janeiro
+            </div>
+        </div>
+        <div class="work-body work-body--media">
+            <div class="fu">
+                <p class="work-role" data-i18n="work.amer.role">SEO · Paid Media · Content · PR</p>
+                <p class="work-desc" data-i18n="work.amer.desc">Worked across digital marketing at one of Brazil's biggest e-commerce platforms, building the brand blog from scratch. SEO strategy, push campaigns, paid media, and PR. Learning that volume and precision aren't opposites.</p>
+                <div class="work-tags">
+                    <span>SEO</span>
+                    <span>Push</span>
+                    <span>Paid Media</span>
+                    <span>PR</span>
+                    <span>WordPress</span>
+                    <span>SemRush</span>
+                </div>
+                <div class="work-stats-grid">
+                    <div class="stat">
+                        <div class="stat-n">+6,509%</div>
+                        <div class="stat-l" data-i18n="work.amer.stat1l">organic traffic growth from zero</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-n">#1</div>
+                        <div class="stat-l" data-i18n="work.amer.stat2l">SEO ranking for core category keywords</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-n">R$6.1M</div>
+                        <div class="stat-l" data-i18n="work.amer.stat3l">push notification revenue in a single month</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-n">100+</div>
+                        <div class="stat-l" data-i18n="work.amer.stat4l">blog articles published</div>
+                    </div>
+                </div>
+            </div>
+            <div class="work-media-col fu">
+                <div class="work-site-thumb">
+                    <iframe src="https://carolapolinario.wixstudio.com/portfolio"
+                        class="work-site-frame" scrolling="no" loading="lazy"
+                        tabindex="-1" title="Americanas Portfolio"></iframe>
+                </div>
+                <a href="https://carolapolinario.wixstudio.com/portfolio" target="_blank" rel="noopener"
+                   class="text-link" style="font-size:.78rem; align-self:flex-start; margin-top:.75rem;" data-i18n="work.amer.viewport">
+                    view portfolio ↗
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CREATIVE -->
+<section class="section" id="creative">
+    <p class="sec-label" data-i18n="sec.creative">Creative</p>
+
+    <p class="creative-section-title" data-i18n="creative.video">Video</p>
+    <div class="proj-list">
+
+        <!-- La Santé en Corée du Sud -->
+        <div class="proj-row fu">
+            <div>
+                <h3 class="proj-title">La Santé en Corée du Sud</h3>
+                <p class="proj-desc" data-i18n="proj.sante.desc">Webdocumentary on South Korea's healthcare and wellness culture.</p>
+                <div class="work-tags" style="margin-top:.75rem;">
+                    <span>Webdoc</span>
+                    <span>Trailer</span>
+                    <span>Master CMW</span>
+                </div>
+                <div class="proj-videos">
+                    <div class="proj-video-item">
+                        <span class="proj-video-lbl">Trailer</span>
+                        <iframe src="https://drive.google.com/file/d/1iusaQ6ZCc8CRyzZ8wj1F6-W6NyrJGLfS/preview"
+                            allowfullscreen title="La Santé — Trailer"></iframe>
+                    </div>
+                    <div class="proj-video-item">
+                        <span class="proj-video-lbl" data-i18n="proj.lbl.webdoc">Webdocumentary</span>
+                        <div class="proj-video-ph" data-i18n="proj.underconstruction">under construction</div>
+                    </div>
+                </div>
+            </div>
+            <span class="proj-type">Webdoc / Trailer<br>Master CMW</span>
+            <a href="https://sante.mastercmw.com" target="_blank" rel="noopener" class="proj-action" data-i18n="proj.visit">visit ↗</a>
+        </div>
+
+        <!-- Romcom Trailer + Brazilian Dictatorship side by side -->
+        <div class="proj-pair fu">
+            <div class="proj-pair-item">
+                <h3 class="proj-title" data-i18n="proj.romcom.title">Romcom Trailer</h3>
+                <p class="proj-desc" data-i18n="proj.romcom.desc">Three women, three nationalities, one apartment in Paris. They formed a punk band to hold it together. Then they all fell for the same man.</p>
+                <div class="work-tags" style="margin-top:.75rem;">
+                    <span>Fake Trailer</span>
+                    <span>Short Film</span>
+                </div>
+                <div class="proj-videos solo">
+                    <div class="proj-video-item">
+                        <span class="proj-video-lbl">Trailer</span>
+                        <iframe src="https://drive.google.com/file/d/15QwQGpr77P8mFlsUof3tOb8V0wUeLDs1/preview"
+                            allowfullscreen title="Romcom Trailer"></iframe>
+                    </div>
+                </div>
+            </div>
+            <div class="proj-pair-item">
+                <h3 class="proj-title" data-i18n="proj.dict.title">Brazilian Dictatorship</h3>
+                <p class="proj-desc" data-i18n="proj.dict.desc">Documentary project on Brazil's military dictatorship, historical memory, political repression, and collective trauma through archival footage.</p>
+                <div class="work-tags" style="margin-top:.75rem;">
+                    <span>Documentary</span>
+                    <span>Archival</span>
+                </div>
+                <div class="proj-videos solo">
+                    <div class="proj-video-item">
+                        <span class="proj-video-lbl">Documentary</span>
+                        <iframe src="https://drive.google.com/file/d/1CJfGx7Q7-zN6asNG8Z55z4TJ5sEq2GC8/preview"
+                            allowfullscreen title="Brazilian Dictatorship"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Web -->
+    <div class="web-list">
+        <p class="creative-section-title" style="margin-top: 2.5rem;" data-i18n="creative.web">Web</p>
+
+        <a href="https://gwangju-exposition.mastercmw.com" target="_blank" rel="noopener" class="web-row fu" style="display:grid;">
+            <div class="web-text">
+                <h3 class="web-title" data-i18n="web.gwangju.title">Gwangju Exposition</h3>
+                <p class="web-desc" data-i18n="web.gwangju.desc">Web experience built for the Gwangju exposition project, editorial design, cultural research, and web development combined.</p>
+                <span class="text-link" style="font-size:.8rem;">gwangju-exposition.mastercmw.com ↗</span>
+            </div>
+            <div class="web-thumb">
+                <iframe src="https://gwangju-exposition.mastercmw.com"
+                    class="web-frame" scrolling="no" loading="lazy"
+                    tabindex="-1" title="Gwangju Exposition preview"></iframe>
+            </div>
+        </a>
+
+        <a href="https://darosapolinario.wixsite.com/trip-to-korea" target="_blank" rel="noopener" class="web-row fu" style="display:grid;">
+            <div class="web-text">
+                <h3 class="web-title" data-i18n="web.korea.title">Trip to Korea</h3>
+                <p class="web-desc" data-i18n="web.korea.desc">A visual travel blog documenting my trip to South Korea, an editorial experience blending personal narrative with photography.</p>
+                <span class="text-link" style="font-size:.8rem;" data-i18n="web.korea.link">view blog ↗</span>
+            </div>
+            <div class="web-thumb">
+                <iframe src="https://darosapolinario.wixsite.com/trip-to-korea"
+                    class="web-frame" scrolling="no" loading="lazy"
+                    tabindex="-1" title="Trip to Korea preview"></iframe>
+            </div>
+        </a>
+
+        <!-- Art Projects -->
+        <div class="art-list">
+            <p class="creative-section-title" style="margin-top: 2.5rem;" data-i18n="creative.art">Art Projects</p>
+
+            <div class="art-grid">
+
+                <div class="art-row fu">
+                    <div class="art-text">
+                        <p class="work-role" data-i18n="art.lobos.role">TV Project</p>
+                        <h3 class="web-title">Rua dos Lobos</h3>
+                        <p class="web-desc" data-i18n="art.lobos.desc">TV series bible for a Brazilian drama set in a university building. Characters, world-building, episode structure, and tone for a 5-episode story exploring identity, sexuality, and belonging.</p>
+                        <a href="https://canva.link/ccxfqzfdapb7259" target="_blank" rel="noopener" class="text-link" style="font-size:.8rem;" data-i18n="art.viewdoc">view document ↗</a>
+                    </div>
+                    <div class="art-thumb">
+                        <iframe src="img/biblia-rua-dos-lobos.pdf"
+                            class="art-frame art-frame--lobos" scrolling="no" loading="lazy"
+                            tabindex="-1" title="Biblia Rua dos Lobos preview"></iframe>
+                    </div>
+                </div>
+
+                <div class="art-row fu">
+                    <div class="art-text">
+                        <p class="work-role" data-i18n="art.sante.role">Dossier Artistique</p>
+                        <h3 class="web-title">La Santé en Corée du Sud</h3>
+                        <p class="web-desc" data-i18n="art.sante.desc">Full production dossier for the Master CMW webdocumentary. Covers concept, visual identity, editorial direction, filming approach, and interactive design for the South Korea health and wellness project.</p>
+                        <a href="https://canva.link/600g83x00yq8udx" target="_blank" rel="noopener" class="text-link" style="font-size:.8rem;" data-i18n="art.viewdoc">view document ↗</a>
+                    </div>
+                    <div class="art-thumb">
+                        <iframe src="img/dossier-artistique-coree.pdf"
+                            class="art-frame art-frame--coree" scrolling="no" loading="lazy"
+                            tabindex="-1" title="Dossier Artistique preview"></iframe>
+                    </div>
+                </div>
+
+                <div class="art-row fu">
+                    <div class="art-text">
+                        <p class="work-role" data-i18n="art.oscar.role">Email Mockup</p>
+                        <h3 class="web-title">Bene Bono</h3>
+                        <p class="web-desc" data-i18n="art.oscar.desc">A conceptual CRM email for Bene Bono, an anti-waste organic grocery, built on an Oscars-night theme and pitched as a seasonal calendar campaign, designed from strategy to copy to layout.</p>
+                        <a href="https://canva.link/gx0onq2hsy4bl3a" target="_blank" rel="noopener" class="text-link" style="font-size:.8rem;" data-i18n="art.viewdoc">view document ↗</a>
+                    </div>
+                    <div class="art-thumb art-thumb--deck">
+                        <div class="art-deck-loop" style="animation-duration:22s;">
+                            <img src="img/email-oscar.png" alt="Bene Bono Oscars email mockup" loading="lazy">
+                            <img src="img/email-oscar.png" alt="" aria-hidden="true" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="art-row fu">
+                    <div class="art-text">
+                        <p class="work-role" data-i18n="art.windmap.role">Visual Identity</p>
+                        <h3 class="web-title">Windmap</h3>
+                        <p class="web-desc" data-i18n="art.windmap.desc">Logo conception and visual identity for a weather and maritime forecast app. Moodboard research, color palette, typography, icon set, and logo development across digital, print, and app icon formats.</p>
+                        <a href="https://drive.google.com/file/d/1MpeLzWopixfzT4fPmSsfR_M1LGEMgzVb/view?usp=share_link" target="_blank" rel="noopener" class="text-link" style="font-size:.8rem;" data-i18n="art.viewdoc">view document ↗</a>
+                    </div>
+                    <div class="art-thumb art-thumb--deck">
+                        <div class="art-deck-loop" style="animation-duration:15s;">
+                            <img src="img/windmap-deck.jpg" alt="Windmap visual identity deck" loading="lazy">
+                            <img src="img/windmap-deck.jpg" alt="" aria-hidden="true" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- OFF THE CLOCK -->
+<section class="section" id="shots">
+    <p class="sec-label" data-i18n="sec.shots">Off the clock</p>
+    <h2 class="shots-title fu" data-i18n="shots.title">Photography</h2>
+    <p class="shots-intro fu" data-i18n="shots.intro">Music, shows, art. What moves me off the clock.</p>
+    <div class="shots fu">
+        <div class="shot-row">
+            <figure class="shot" style="flex:.686 1 151px"><img src="img/shows/web/12.jpg" width="1235" height="1800" alt="Charli xcx live" loading="lazy"><figcaption><b>Charli xcx</b><span>2025</span></figcaption></figure>
+            <figure class="shot" style="flex:.638 1 140px"><img src="img/shows/web/14.jpg" width="1013" height="1588" alt="Florence and The Machine live" loading="lazy"><figcaption><b>Florence and The Machine</b><span>2026</span></figcaption></figure>
+            <figure class="shot" style="flex:1.018 1 224px"><img src="img/shows/web/09.jpg" width="1179" height="1158" alt="Arctic Monkeys live" loading="lazy"><figcaption><b>Arctic Monkeys</b><span>2022</span></figcaption></figure>
+            <figure class="shot shot--keep" style="flex:1.779 1 391px"><img src="img/shows/web/05.jpg" width="1800" height="1012" alt="Coldplay live" loading="lazy"><figcaption><b>Coldplay</b><span>2023</span></figcaption></figure>
+            <figure class="shot" style="flex:.563 1 124px"><img src="img/shows/web/03.jpg" width="1013" height="1800" alt="Tamino live" loading="lazy"><figcaption><b>Tamino</b><span>2025</span></figcaption></figure>
+            <figure class="shot" style="flex:.716 1 158px"><img src="img/shows/web/07.jpg" width="1288" height="1800" alt="Lana Del Rey live" loading="lazy"><figcaption><b>Lana Del Rey</b><span>2023</span></figcaption></figure>
+        </div>
+        <div class="shot-row">
+            <figure class="shot" style="flex:1.854 1 408px"><img src="img/shows/web/11.jpg" width="1800" height="971" alt="Florence and The Machine live" loading="lazy"><figcaption><b>Florence and The Machine</b><span>2023</span></figcaption></figure>
+            <figure class="shot shot--keep" style="flex:.676 1 149px"><img src="img/shows/web/08.jpg" width="770" height="1139" alt="Måneskin live" loading="lazy"><figcaption><b>Måneskin</b><span>2023</span></figcaption></figure>
+            <figure class="shot" style="flex:1.028 1 226px"><img src="img/shows/web/10.jpg" width="1179" height="1147" alt="Lana Del Rey live" loading="lazy"><figcaption><b>Lana Del Rey</b><span>2023</span></figcaption></figure>
+            <figure class="shot" style="flex:.816 1 180px"><img src="img/shows/web/02.jpg" width="1350" height="1654" alt="Tamino live" loading="lazy"><figcaption><b>Tamino</b><span>2025</span></figcaption></figure>
+            <figure class="shot" style="flex:.576 1 127px"><img src="img/shows/web/04.jpg" width="1037" height="1800" alt="Lorde live" loading="lazy"><figcaption><b>Lorde</b><span>2025</span></figcaption></figure>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+    <p class="sec-label" data-i18n="sec.contact">Contact</p>
+    <h2 class="contact-big fu" data-i18n="contact.title">Let's<br>talk.</h2>
+    <p class="contact-sub fu" data-i18n="contact.sub">Open to opportunities in marketing, CRM, copywriting,<br>and content strategy. In French, English, or Portuguese.</p>
+    <div class="contact-links fu">
+        <a href="mailto:apolinariodarosa@gmail.com" class="c-link">
+            apolinariodarosa@gmail.com ↗
+        </a>
+        <a href="https://www.linkedin.com/in/carolinaapolinario/" target="_blank" rel="noopener" class="c-link">
+            linkedin.com/in/carolinaapolinario ↗
+        </a>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <span>Carolina Apolinário · 2026</span>
+    <span>Paris, France</span>
+</footer>
+
+<script>
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => {
+    nav.classList.toggle('stuck', window.scrollY > 50);
+}, { passive: true });
+
+document.getElementById('nav-toggle').addEventListener('click', () => {
+    document.getElementById('nav-links').classList.toggle('open');
+});
+
+const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+        if (!e.isIntersecting) return;
+        e.target.classList.add('vis');
+        io.unobserve(e.target);
+    });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.fu').forEach(el => io.observe(el));
+
+document.querySelectorAll('.video-embed').forEach(btn => {
+    btn.addEventListener('click', () => {
+        const iframe = document.createElement('iframe');
+        iframe.src = btn.dataset.src;
+        iframe.allow = 'autoplay';
+        iframe.allowFullscreen = true;
+        iframe.title = btn.getAttribute('aria-label');
+        btn.replaceWith(iframe);
+    });
+});
+
+// touch devices, no hover available
+if (window.matchMedia('(hover: none)').matches) {
+    document.querySelectorAll('.shot').forEach(fig => {
+        fig.addEventListener('click', () => {
+            const wasActive = fig.classList.contains('active');
+            document.querySelectorAll('.shot.active').forEach(f => f.classList.remove('active'));
+            if (!wasActive) fig.classList.add('active');
+        });
+    });
+}
+
+// ── i18n : PT / EN / FR 
+const I18N = {
+  en: {
+    "nav.work":"work","nav.creative":"creative","nav.shots":"off the clock","nav.contact":"contact",
+    "web.gwangju.title":"Gwangju Exposition","web.korea.title":"Trip to Korea","proj.romcom.title":"Romcom Trailer","proj.dict.title":"Brazilian Dictatorship",
+    "hero.where":`<span>CRM Specialist<br>Copywriter<br>Content Strategist</span><span style="color: var(--sub); letter-spacing: .08em;">Paris, France</span>`,
+    "hero.desc":`Six years of CRM, copy and international content strategy.`,
+    "cta.work":"work ↓","cta.contact":"contact ↓",
+    "sec.about":"About",
+    "about.role":"Marketing Specialist<br>&amp; Copywriter",
+    "about.meta":`Based in Paris, FR<br>From Rio de Janeiro, BR<br><br>Master CMW<br>Université Gustave Eiffel<br>2024–2026<br><br>6+ years experience`,
+    "about.p1":`I started in digital marketing at one of Brazil's largest e-commerce platforms and learned fast that every word has a cost and every click tells a story.`,
+    "about.p2":`Since then: global CRM at <strong>Deezer</strong>, growth and localisation at <strong>Selina</strong>, and always writing: campaigns, copy, content, in three languages.`,
+    "about.p3":`I think in cross-cultural. I like work that is precise and feels human at the same time.`,
+    "sec.work":"Work",
+    "work.deezer.period":"CRM Specialist<br>Sep 2024 – Sep 2025<br>Paris",
+    "work.deezer.role":"CRM · Lifecycle · Localisation",
+    "work.deezer.desc":`Coordinated global CRM campaigns across EMEA and LATAM, from email and push segmentation to A/B testing across millions of subscribers. Supervised campaign copy across the brand's key languages.`,
+    "work.deezer.stat1l":"global campaign coverage",
+    "work.deezer.stat2l":"copy ideation & supervision",
+    "media.caption":`Example of LATAM communication featuring guest artist Capital Inicial to celebrate Rock Day.`,
+    "work.selina.period":"Growth Marketing & Localisation<br>Mar 2022 – Aug 2024<br>Remote",
+    "work.selina.role":"Copywriting · Transcreation · CRM",
+    "work.selina.desc":`Copywriter and translator for a global hospitality brand with properties in 25+ countries. Wrote and transcreated CRM, PPC and newsletter content end to end, adapting voice, tone and cultural nuance from English to Portuguese across global markets.`,
+    "work.selina.stat1l":"email open rate lift on localised campaigns",
+    "work.selina.stat2l":"CTR uplift through data personalisation and A/B testing",
+    "work.selina.stat3l":"unsubscribe rate kept low through targeted, localised communication",
+    "work.selina.stat4l":"of the brand's Portuguese content owned, written and transcreated",
+    "work.amer.period":"Marketing Specialist<br>Sep 2019 – Jun 2022<br>Rio de Janeiro",
+    "work.amer.role":"SEO · Paid Media · Content · PR",
+    "work.amer.desc":`Worked across digital marketing at one of Brazil's biggest e-commerce platforms, building the brand blog from scratch. SEO strategy, push campaigns, paid media, and PR. Learning that volume and precision aren't opposites.`,
+    "work.amer.stat1l":"organic traffic growth from zero",
+    "work.amer.stat2l":"SEO ranking for core category keywords",
+    "work.amer.stat3l":"push notification revenue in a single month",
+    "work.amer.stat4l":"blog articles published",
+    "work.amer.viewport":"view portfolio ↗",
+    "sec.creative":"Creative","creative.video":"Video",
+    "proj.sante.desc":"Webdocumentary on South Korea's healthcare and wellness culture.",
+    "proj.lbl.webdoc":"Webdocumentary","proj.underconstruction":"under construction","proj.visit":"visit ↗",
+    "proj.romcom.desc":`Three women, three nationalities, one apartment in Paris. They formed a punk band to hold it together. Then they all fell for the same man.`,
+    "proj.dict.desc":`Documentary project on Brazil's military dictatorship, historical memory, political repression, and collective trauma through archival footage.`,
+    "creative.web":"Web",
+    "web.gwangju.desc":`Web experience built for the Gwangju exposition project, editorial design, cultural research, and web development combined.`,
+    "web.korea.desc":`A visual travel blog documenting my trip to South Korea, an editorial experience blending personal narrative with photography.`,
+    "web.korea.link":"view blog ↗",
+    "creative.art":"Art Projects",
+    "art.lobos.role":"TV Project",
+    "art.lobos.desc":`TV series bible for a Brazilian drama set in a university building. Characters, world-building, episode structure, and tone for a 5-episode story exploring identity, sexuality, and belonging.`,
+    "art.sante.role":"Artistic Dossier",
+    "art.sante.desc":`Full production dossier for the Master CMW webdocumentary. Covers concept, visual identity, editorial direction, filming approach, and interactive design for the South Korea health and wellness project.`,
+    "art.oscar.role":"Email Mockup",
+    "art.oscar.desc":`A conceptual CRM email for Bene Bono, an anti-waste organic grocery, built on an Oscars-night theme and pitched as a seasonal calendar campaign, designed from strategy to copy to layout.`,
+    "art.windmap.role":"Visual Identity",
+    "art.windmap.desc":`Logo conception and visual identity for a weather and maritime forecast app. Moodboard research, color palette, typography, icon set, and logo development across digital, print, and app icon formats.`,
+    "art.viewdoc":"view document ↗",
+    "sec.shots":"Off the clock","shots.title":"Photography",
+    "shots.intro":"Music, shows, art. What moves me off the clock.",
+    "sec.contact":"Contact",
+    "contact.title":"Let's<br>talk.",
+    "contact.sub":`Open to opportunities in marketing, CRM, copywriting,<br>and content strategy. In French, English, or Portuguese.`
+  },
+  pt: {
+    "nav.work":"trabalho","nav.creative":"criativo","nav.shots":"horas vagas","nav.contact":"contato",
+    "web.gwangju.title":"Exposição de Gwangju","web.korea.title":"Viagem à Coreia","proj.romcom.title":"Trailer de Romcom","proj.dict.title":"Ditadura Brasileira",
+    "hero.where":`<span>Especialista em CRM<br>Copywriter<br>Estrategista de Conteúdo</span><span style="color: var(--sub); letter-spacing: .08em;">Paris, França</span>`,
+    "hero.desc":`Seis anos de CRM, copy e estratégia de conteúdo internacional.`,
+    "cta.work":"trabalho ↓","cta.contact":"contato ↓",
+    "sec.about":"Sobre",
+    "about.role":"Especialista em Marketing<br>&amp; Copywriter",
+    "about.meta":`Baseada em Paris, FR<br>De Rio de Janeiro, BR<br><br>Master CMW<br>Université Gustave Eiffel<br>2024–2026<br><br>6+ anos de experiência`,
+    "about.p1":`Comecei no marketing digital em uma das maiores plataformas de e-commerce do Brasil e aprendi rápido que cada palavra tem um custo e cada clique conta uma história.`,
+    "about.p2":`Desde então: CRM global na <strong>Deezer</strong>, growth e localização na <strong>Selina</strong>, e sempre escrevendo: campanhas, copy, conteúdo, em três idiomas.`,
+    "about.p3":`Penso de forma intercultural. Gosto de trabalhos que sejam precisos e humanos ao mesmo tempo.`,
+    "sec.work":"Trabalho",
+    "work.deezer.period":"Especialista em CRM<br>Set 2024 – Set 2025<br>Paris",
+    "work.deezer.role":"CRM · Ciclo de Vida · Localização",
+    "work.deezer.desc":`Coordenei campanhas globais de CRM em EMEA e LATAM, da segmentação de e-mail e push aos testes A/B com milhões de inscritos. Supervisionei a copy das campanhas nos principais idiomas da marca.`,
+    "work.deezer.stat1l":"cobertura global de campanhas",
+    "work.deezer.stat2l":"ideação e supervisão de copy",
+    "media.caption":`Exemplo de comunicação LATAM com o artista convidado Capital Inicial para celebrar o Dia do Rock.`,
+    "work.selina.period":"Growth Marketing & Localização<br>Mar 2022 – Ago 2024<br>Remoto",
+    "work.selina.role":"Copywriting · Transcriação · CRM",
+    "work.selina.desc":`Copywriter e tradutora para uma marca global de hospitalidade com propriedades em mais de 25 países. Escrevi e transcriei conteúdo de CRM, PPC e newsletters de ponta a ponta, adaptando voz, tom e nuance cultural do inglês para o português em mercados globais.`,
+    "work.selina.stat1l":"aumento na taxa de abertura de e-mail em campanhas localizadas",
+    "work.selina.stat2l":"aumento de CTR via personalização de dados e testes A/B",
+    "work.selina.stat3l":"taxa de descadastro mantida baixa com comunicação localizada e segmentada",
+    "work.selina.stat4l":"do conteúdo em português da marca criado, escrito e transcriado",
+    "work.amer.period":"Especialista em Marketing<br>Set 2019 – Jun 2022<br>Rio de Janeiro",
+    "work.amer.role":"SEO · Mídia Paga · Conteúdo · PR",
+    "work.amer.desc":`Atuei no marketing digital de uma das maiores plataformas de e-commerce do Brasil, construindo o blog da marca do zero. Estratégia de SEO, campanhas de push, mídia paga e PR. Aprendendo que volume e precisão não são opostos.`,
+    "work.amer.stat1l":"crescimento de tráfego orgânico do zero",
+    "work.amer.stat2l":"ranking SEO em palavras-chave da marca",
+    "work.amer.stat3l":"receita de notificações push em um único mês",
+    "work.amer.stat4l":"artigos de blog publicados",
+    "work.amer.viewport":"ver portfólio ↗",
+    "sec.creative":"Criativo","creative.video":"Vídeo",
+    "proj.sante.desc":"Webdocumentário sobre a cultura de saúde e bem-estar da Coreia do Sul.",
+    "proj.lbl.webdoc":"Webdocumentário","proj.underconstruction":"em construção","proj.visit":"visitar ↗",
+    "proj.romcom.desc":`Três mulheres, três nacionalidades, um apartamento em Paris. Formaram uma banda punk para se manterem unidas. Então todas se apaixonaram pelo mesmo homem.`,
+    "proj.dict.desc":`Projeto documental sobre a ditadura militar brasileira, memória histórica, repressão política e trauma coletivo através de imagens de arquivo.`,
+    "creative.web":"Web",
+    "web.gwangju.desc":`Experiência web criada para o projeto da exposição de Gwangju, combinando design editorial, pesquisa cultural e desenvolvimento web.`,
+    "web.korea.desc":`Um blog de viagem visual documentando minha viagem à Coreia do Sul, uma experiência editorial unindo narrativa pessoal e fotografia.`,
+    "web.korea.link":"ver blog ↗",
+    "creative.art":"Projetos Artísticos",
+    "art.lobos.role":"Projeto de TV",
+    "art.lobos.desc":`Bíblia de série de TV para um drama brasileiro ambientado em um prédio universitário. Personagens, construção de mundo, estrutura de episódios e tom para uma história de 5 episódios sobre identidade, sexualidade e pertencimento.`,
+    "art.sante.role":"Dossiê Artístico",
+    "art.sante.desc":`Dossiê de produção completo para o webdocumentário do Master CMW. Abrange conceito, identidade visual, direção editorial, abordagem de filmagem e design interativo para o projeto de saúde e bem-estar da Coreia do Sul.`,
+    "art.oscar.role":"Mockup de Email",
+    "art.oscar.desc":`Concepção de email de CRM para a Bene Bono, mercado orgânico anti-desperdício, com tema de noite do Oscar e sugerido como campanha para o calendário sazonal, pensado da estratégia à copy e ao layout.`,
+    "art.windmap.role":"Identidade Visual",
+    "art.windmap.desc":`Concepção de logo e identidade visual para um app de previsão do tempo e marítima. Pesquisa de moodboard, paleta de cores, tipografia, conjunto de ícones e desenvolvimento de logo em formatos digital, impresso e ícone de app.`,
+    "art.viewdoc":"ver documento ↗",
+    "sec.shots":"Nas horas vagas","shots.title":"Fotografia",
+    "shots.intro":"Música, shows, arte. O que me move fora do trabalho.",
+    "sec.contact":"Contato",
+    "contact.title":"Vamos<br>conversar.",
+    "contact.sub":`Aberta a oportunidades em marketing, CRM, copywriting<br>e estratégia de conteúdo. Em francês, inglês ou português.`
+  },
+  fr: {
+    "nav.work":"travail","nav.creative":"créatif","nav.shots":"à côté","nav.contact":"contact",
+    "web.gwangju.title":"Exposition de Gwangju","web.korea.title":"Voyage en Corée","proj.romcom.title":"Bande-annonce Romcom","proj.dict.title":"Dictature Brésilienne",
+    "hero.where":`<span>Spécialiste CRM<br>Copywriter<br>Stratège de Contenu</span><span style="color: var(--sub); letter-spacing: .08em;">Paris, France</span>`,
+    "hero.desc":`Six ans de CRM, copy et stratégie de contenu internationale.`,
+    "cta.work":"travail ↓","cta.contact":"contact ↓",
+    "sec.about":"À propos",
+    "about.role":"Spécialiste Marketing<br>&amp; Copywriter",
+    "about.meta":`Basée à Paris, FR<br>De Rio de Janeiro, BR<br><br>Master CMW<br>Université Gustave Eiffel<br>2024–2026<br><br>6+ ans d'expérience`,
+    "about.p1":`J'ai débuté dans le marketing digital sur l'une des plus grandes plateformes e-commerce du Brésil et j'ai vite appris que chaque mot a un coût et chaque clic raconte une histoire.`,
+    "about.p2":`Depuis : CRM global chez <strong>Deezer</strong>, growth et localisation chez <strong>Selina</strong>, et toujours l'écriture : campagnes, copy, contenu, en trois langues.`,
+    "about.p3":`Je pense en interculturel. J'aime un travail à la fois précis et profondément humain.`,
+    "sec.work":"Travail",
+    "work.deezer.period":"Spécialiste CRM<br>Sep 2024 – Sep 2025<br>Paris",
+    "work.deezer.role":"CRM · Cycle de Vie · Localisation",
+    "work.deezer.desc":`J'ai coordonné des campagnes CRM globales sur EMEA et LATAM, de la segmentation e-mail et push aux tests A/B sur des millions d'abonnés. J'ai supervisé la copy des campagnes dans les langues clés de la marque.`,
+    "work.deezer.stat1l":"couverture globale des campagnes",
+    "work.deezer.stat2l":"idéation et supervision de copy",
+    "media.caption":`Exemple de communication LATAM avec l'artiste invité Capital Inicial pour célébrer le Jour du Rock.`,
+    "work.selina.period":"Growth Marketing & Localisation<br>Mar 2022 – Aoû 2024<br>À distance",
+    "work.selina.role":"Copywriting · Transcréation · CRM",
+    "work.selina.desc":`Copywriter et traductrice pour une marque d'hôtellerie mondiale présente dans plus de 25 pays. J'ai rédigé et transcréé les contenus CRM, PPC et newsletters de bout en bout, en adaptant la voix, le ton et les nuances culturelles de l'anglais vers le portugais sur les marchés mondiaux.`,
+    "work.selina.stat1l":"hausse du taux d'ouverture des e-mails sur les campagnes localisées",
+    "work.selina.stat2l":"hausse du CTR via personnalisation des données et tests A/B",
+    "work.selina.stat3l":"taux de désabonnement maintenu bas grâce à une communication ciblée et localisée",
+    "work.selina.stat4l":"du contenu portugais de la marque rédigé et transcréé de A à Z",
+    "work.amer.period":"Spécialiste Marketing<br>Sep 2019 – Juin 2022<br>Rio de Janeiro",
+    "work.amer.role":"SEO · Média Payant · Contenu · RP",
+    "work.amer.desc":`J'ai travaillé dans le marketing digital de l'une des plus grandes plateformes e-commerce du Brésil, en construisant le blog de la marque de zéro. Stratégie SEO, campagnes push, média payant et RP. En apprenant que volume et précision ne s'opposent pas.`,
+    "work.amer.stat1l":"croissance du trafic organique partant de zéro",
+    "work.amer.stat2l":"classement SEO sur les mots-clés de la marque",
+    "work.amer.stat3l":"revenus des notifications push en un seul mois",
+    "work.amer.stat4l":"articles de blog publiés",
+    "work.amer.viewport":"voir le portfolio ↗",
+    "sec.creative":"Créatif","creative.video":"Vidéo",
+    "proj.sante.desc":"Webdocumentaire sur la culture de la santé et du bien-être en Corée du Sud.",
+    "proj.lbl.webdoc":"Webdocumentaire","proj.underconstruction":"en construction","proj.visit":"visiter ↗",
+    "proj.romcom.desc":`Trois femmes, trois nationalités, un appartement à Paris. Elles forment un groupe punk pour tenir le coup. Puis elles tombent toutes amoureuses du même homme.`,
+    "proj.dict.desc":`Projet documentaire sur la dictature militaire brésilienne, la mémoire historique, la répression politique et le traumatisme collectif à travers des images d'archives.`,
+    "creative.web":"Web",
+    "web.gwangju.desc":`Expérience web conçue pour le projet de l'exposition de Gwangju, alliant design éditorial, recherche culturelle et développement web.`,
+    "web.korea.desc":`Un blog de voyage visuel documentant mon séjour en Corée du Sud, une expérience éditoriale mêlant récit personnel et photographie.`,
+    "web.korea.link":"voir le blog ↗",
+    "creative.art":"Projets Artistiques",
+    "art.lobos.role":"Projet TV",
+    "art.lobos.desc":`Bible de série TV pour un drame brésilien situé dans un bâtiment universitaire. Personnages, univers, structure des épisodes et ton pour une histoire en 5 épisodes sur l'identité, la sexualité et l'appartenance.`,
+    "art.sante.role":"Dossier Artistique",
+    "art.sante.desc":`Dossier de production complet pour le webdocumentaire du Master CMW. Concept, identité visuelle, direction éditoriale, approche de tournage et design interactif pour le projet santé et bien-être en Corée du Sud.`,
+    "art.oscar.role":"Maquette e-mail",
+    "art.oscar.desc":`Un e-mail CRM conceptuel pour Bene Bono, épicerie bio anti-gaspillage, sur le thème de la soirée des Oscars et proposé comme campagne pour le calendrier saisonnier, pensé de la stratégie à la copy et à la mise en page.`,
+    "art.windmap.role":"Identité Visuelle",
+    "art.windmap.desc":`Conception de logo et identité visuelle pour une application de météo et de prévision maritime. Recherche moodboard, palette de couleurs, typographie, jeu d'icônes et développement du logo en formats numérique, print et icône d'app.`,
+    "art.viewdoc":"voir le document ↗",
+    "sec.shots":"À côté","shots.title":"Photographie",
+    "shots.intro":"Musique, concerts, art. Ce qui me fait vibrer hors du travail.",
+    "sec.contact":"Contact",
+    "contact.title":"Parlons.",
+    "contact.sub":`Ouverte aux opportunités en marketing, CRM, copywriting<br>et stratégie de contenu. En français, anglais ou portugais.`
+  }
+};
+const LANG_KEY = 'portfolio_lang';
+function applyLang(lang){
+    if(!I18N[lang]) lang = 'en';
+    const dict = I18N[lang];
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+        const v = dict[el.getAttribute('data-i18n')];
+        if(v !== undefined) el.innerHTML = v;
+    });
+    document.documentElement.lang = lang;
+    try { localStorage.setItem(LANG_KEY, lang); } catch(e) {}
+    document.querySelectorAll('#lang-switch button').forEach(b => {
+        b.classList.toggle('active', b.dataset.lang === lang);
+    });
+}
+(function initLang(){
+    let lang;
+    try { lang = localStorage.getItem(LANG_KEY); } catch(e) {}
+    if(!lang){
+        const n = (navigator.language || 'en').slice(0,2).toLowerCase();
+        lang = (n === 'pt' || n === 'fr') ? n : 'en';
+    }
+    applyLang(lang);
+    document.querySelectorAll('#lang-switch button').forEach(b => {
+        b.addEventListener('click', () => applyLang(b.dataset.lang));
+    });
+})();
+</script>
 </body>
 </html>
